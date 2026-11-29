@@ -27,3 +27,9 @@ a detailed system picture of the project:
 <img width="887" height="720" alt="gas detection system" src="https://github.com/user-attachments/assets/853728e8-0429-4daf-bff7-d62b229ef5e7" />
 
 
+
+
+
+
+This is an educational prototype, not a certified gas safety device. The displayed percentage is a mapped sensor reading, not a calibrated gas concentration measurement in PPM. It should not be relied upon to detect dangerous gas leaks or protect people.
+
