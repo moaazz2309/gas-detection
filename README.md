@@ -31,5 +31,5 @@ a detailed system picture of the project:
 
 
 
-This is an educational prototype, not a certified gas safety device. The displayed percentage is a mapped sensor reading, not a calibrated gas concentration measurement in PPM. It should not be relied upon to detect dangerous gas leaks or protect people.
+This is an educational prototype, not a certified gas safety device.It should not be relied upon to detect dangerous gas leaks or protect people.
 
